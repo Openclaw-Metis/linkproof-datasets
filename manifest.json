@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026.12.19.gov2.52163782beab",
+  "datasetVersion": "2026.12.20.gov2.e7a6022069c5",
   "datasetURL": "scam-datasets.json",
-  "sha256": "023ebc22d3715c65a9c8ede88d932d0fb99b1c1a6717373f543ca1a4df5ec3f7",
-  "publishedAt": "2026-12-18T22:09:53Z",
+  "sha256": "7a084758624f9fd024e31d56b4ec17561d3d4108d622e674ff49965866e211b7",
+  "publishedAt": "2026-12-19T21:28:40Z",
   "minimumAppVersion": "0.1.0"
 }
