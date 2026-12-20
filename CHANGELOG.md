@@ -1,5 +1,14 @@
 # LinkProof Dataset Changelog
 
+## 2026.12.21.gov2.488d91cb8aac - 2026-12-20T21:45:16Z
+
+- Records: 113,379
+- Sources: 15
+- Added records: 95
+- Removed records: 218
+- Dedupe: 15,765 of 129,144 source records
+- Source kept/seen: moda-ecommerce-rpz 1,651/1,734, npa-fake-investment 29,765/45,215, npa-stopped-resolution 52,675/52,907, src_phishtank 29,288/29,288
+
 ## 2026.12.20.gov2.e7a6022069c5 - 2026-12-19T21:28:40Z
 
 - Records: 113,502

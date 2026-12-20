@@ -174,15 +174,15 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "109644coinbase.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-11",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "10ne1.square.site",
     "pathPrefix": "",
     "datasetDate": "2026-07-29",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "111obmen.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -2358,12 +2358,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "7e2c2a51.zuanshike.net",
-    "pathPrefix": "/c879db16",
-    "datasetDate": "2026-10-30",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "7hbz.com",
     "pathPrefix": "/fingerprint.php",
     "datasetDate": "2026-08-12",
@@ -2481,12 +2475,6 @@
     "domain": "873482418024-29jungspl.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-06-30",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "8862cf06.711php-ph.net",
-    "pathPrefix": "/de126c2e",
-    "datasetDate": "2026-10-24",
     "sourceID": "src_phishtank"
   },
   {
@@ -2625,12 +2613,6 @@
     "domain": "9h3evw7i1f6d-pages-dev.translate.goog",
     "pathPrefix": "/site3.sbisec.co.jp.html",
     "datasetDate": "2025-05-07",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "9nn.98a.mytemp.website",
-    "pathPrefix": "/biznes/auth",
-    "datasetDate": "2026-10-27",
     "sourceID": "src_phishtank"
   },
   {
@@ -2964,6 +2946,18 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "abo-primebe.info",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "abo-primebe.info",
+    "pathPrefix": "/index.php",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "about.me",
     "pathPrefix": "/thewordytog",
     "datasetDate": "2025-01-10",
@@ -3204,12 +3198,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "accounts.google.analiseja.site",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-09",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "accounts.google.com",
     "pathPrefix": "/ServiceLogin",
     "datasetDate": "2022-03-25",
@@ -3289,12 +3277,6 @@
   },
   {
     "domain": "acesso.gerentedigital.site",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "acessoempresarial.site",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
     "sourceID": "src_phishtank"
@@ -3468,12 +3450,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "actualizationbhd.webcindario.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-02-18",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "actuinfosog.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
@@ -3549,12 +3525,6 @@
     "domain": "adept-producer-5628.ck.page",
     "pathPrefix": "/bd101ba8ae",
     "datasetDate": "2022-05-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "adesaoclienteprincipal.com",
-    "pathPrefix": "/home.php",
-    "datasetDate": "2026-04-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -4260,18 +4230,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro-lokalnie.atlasteal.cfd",
-    "pathPrefix": "/plza7msf8l8e",
-    "datasetDate": "2026-12-08",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro-lokalnie.aukcj78995-f09.lat",
-    "pathPrefix": "",
-    "datasetDate": "2026-05-10",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro-lokalnie.bm521.cc",
     "pathPrefix": "",
     "datasetDate": "2026-11-29",
@@ -4340,7 +4298,7 @@
   {
     "domain": "allegro-lokalnie.id2893422.shop",
     "pathPrefix": "",
-    "datasetDate": "2026-12-19",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -4404,12 +4362,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro-lokalnie.ofert83481.shop",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-30",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro-lokalnie.optimaleasy282.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-10-24",
@@ -4419,6 +4371,12 @@
     "domain": "allegro-lokalnie.oreon.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro-lokalnie.pl-3789273.sbs",
+    "pathPrefix": "/oferta/konsola-sony-playstation-5-ps5-slim-z-napędem-na-płyty-1tb-super-stan-zestaw-toruń-e85e2c64",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -4554,12 +4512,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.0feta-843324.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-19",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.0feta-8434.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-19",
@@ -4668,12 +4620,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.2829467234278438.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-09",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.302lrf9rezerwacja.top",
     "pathPrefix": "",
     "datasetDate": "2026-11-27",
@@ -4707,6 +4653,12 @@
     "domain": "allegro.4752399ff9.pl",
     "pathPrefix": "",
     "datasetDate": "2026-07-15",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.54341.shop",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -4782,12 +4734,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.8203953.xyz",
-    "pathPrefix": "/a/ps5-pro-2tb-nowa-konsola",
-    "datasetDate": "2026-11-24",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.8245x129n9.top",
     "pathPrefix": "/konsola-playstation-5-pro-plus-g/1v6n94zvwyv6",
     "datasetDate": "2026-12-09",
@@ -4842,12 +4788,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.94832432vv.pl",
-    "pathPrefix": "",
-    "datasetDate": "2026-07-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.9605ng538rezerwacja.top",
     "pathPrefix": "",
     "datasetDate": "2026-12-01",
@@ -4863,6 +4803,24 @@
     "domain": "allegro.9t882123hh.courses",
     "pathPrefix": "",
     "datasetDate": "2026-11-11",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.adawd.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.addwbss.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.adwddaw.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -4920,12 +4878,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.auth-1028602958171292612832.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.auth-zakup48364.shop",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
@@ -4944,6 +4896,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegro.baythrow.sbs",
+    "pathPrefix": "/5ng3csv0p",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegro.bbdbw.shop",
     "pathPrefix": "",
     "datasetDate": "2026-11-28",
@@ -4953,6 +4911,12 @@
     "domain": "allegro.bdddbw.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-01",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.beihainews.xyz",
+    "pathPrefix": "/book/45923796",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -4989,6 +4953,12 @@
     "domain": "allegro.breezeworld.cfd",
     "pathPrefix": "/jv88g5",
     "datasetDate": "2026-12-07",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.clearhawk71.sbs",
+    "pathPrefix": "/7ryk6f9d",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5148,6 +5118,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegro.ezcap81.sbs",
+    "pathPrefix": "/ek73oyk2k",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegro.fdgdg.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
@@ -5163,6 +5139,12 @@
     "domain": "allegro.fernquad.sbs",
     "pathPrefix": "/vpnbdbga",
     "datasetDate": "2026-12-16",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.flexpacific.sbs",
+    "pathPrefix": "/kej4ekb",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5211,6 +5193,12 @@
     "domain": "allegro.greatteam.sbs",
     "pathPrefix": "/aejs0y",
     "datasetDate": "2026-12-15",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.gustdeal.sbs",
+    "pathPrefix": "/cabu9oqm76",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5276,7 +5264,7 @@
   {
     "domain": "allegro.id2893422.shop",
     "pathPrefix": "",
-    "datasetDate": "2026-12-19",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5312,7 +5300,7 @@
   {
     "domain": "allegro.ivoryweb.sbs",
     "pathPrefix": "",
-    "datasetDate": "2026-12-19",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5331,6 +5319,12 @@
     "domain": "allegro.justfur.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-12-08",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.kategoria-43556.cfd",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5376,15 +5370,15 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.lightning-white.cfd",
-    "pathPrefix": "/mbrwveeb5b13o",
-    "datasetDate": "2026-12-05",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.limevoyage.cfd",
     "pathPrefix": "/tkjbyxgls4",
     "datasetDate": "2026-12-07",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.lionmeta.sbs",
+    "pathPrefix": "/j5ks7m1",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5397,12 +5391,6 @@
     "domain": "allegro.lokalna-49382.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-07-24",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.lokalna-oferta789459.xyz",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -5421,6 +5409,12 @@
     "domain": "allegro.lokalne-oferty8423.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-11-18",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.lunanews.xyz",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -5532,6 +5526,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegro.o900122.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegro.o9013.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-15",
@@ -5604,6 +5604,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegro.ofert88902.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegro.ofert89423.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
@@ -5646,12 +5652,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.oferta-4826.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-29",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.oferta-4829.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-03",
@@ -5679,12 +5679,6 @@
     "domain": "allegro.oferta10932j12.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.oferta293484pl.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-03-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -5868,12 +5862,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.oswspw.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-01",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.owsows.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-01",
@@ -5898,21 +5886,9 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.palmglobal.sbs",
-    "pathPrefix": "/ndyqj52yr8s",
-    "datasetDate": "2026-12-19",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.phaselock.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.pi-48915.lat",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-17",
     "sourceID": "src_phishtank"
   },
   {
@@ -5976,12 +5952,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegro.pl-376252l72652726262oferta927263438h662.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-24",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegro.pl-412542.cfd",
     "pathPrefix": "/sony-playstation-5-pro-2tb-4k-ze/xlcoyt4rfnuz",
     "datasetDate": "2026-12-04",
@@ -6003,12 +5973,6 @@
     "domain": "allegro.pl-786hbjfds78afbshj.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.pl-83345.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-17",
     "sourceID": "src_phishtank"
   },
   {
@@ -6051,12 +6015,6 @@
     "domain": "allegro.pl-httpsdigital738296.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-11-21",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.pl-jesienne-oferty-84814.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-24",
     "sourceID": "src_phishtank"
   },
   {
@@ -6207,12 +6165,6 @@
     "domain": "allegro.pl-oferta853654898.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-11-21",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.pl-oferta896712.lol",
-    "pathPrefix": "",
-    "datasetDate": "2026-08-31",
     "sourceID": "src_phishtank"
   },
   {
@@ -6387,12 +6339,6 @@
     "domain": "allegro.pl46954.top",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegro.pl471135.top",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-13",
     "sourceID": "src_phishtank"
   },
   {
@@ -6606,6 +6552,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegro.seed75.sbs",
+    "pathPrefix": "/9p8kmcar9bvh03",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegro.sg92438712.help",
     "pathPrefix": "",
     "datasetDate": "2026-10-19",
@@ -6663,6 +6615,12 @@
     "domain": "allegro.smuk291005.buzz",
     "pathPrefix": "",
     "datasetDate": "2026-11-05",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.snapplace.sbs",
+    "pathPrefix": "/3r1ljw5",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -6816,6 +6774,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegro.udawd.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegro.ultrapast99.sbs",
     "pathPrefix": "/vhx0ai",
     "datasetDate": "2026-12-14",
@@ -6825,6 +6789,18 @@
     "domain": "allegro.un3.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.uniquevillage14.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.uniquevillage14.sbs",
+    "pathPrefix": "/az0qzmx8i",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -6861,6 +6837,12 @@
     "domain": "allegro.virtual643.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-16",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegro.vividlegacy1.sbs",
+    "pathPrefix": "/7ueoib2",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -6936,9 +6918,21 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokainie.hero678.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokainie.hero678.sbs",
+    "pathPrefix": "/zjv3sbv6",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokainie.id2893422.shop",
     "pathPrefix": "",
-    "datasetDate": "2026-12-19",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -6951,12 +6945,6 @@
     "domain": "allegrolokainie.nowleapinstant.cfd",
     "pathPrefix": "/jbmjkezi",
     "datasetDate": "2026-12-06",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokainie.pl-85563.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-07-03",
     "sourceID": "src_phishtank"
   },
   {
@@ -7023,12 +7011,6 @@
     "domain": "allegrolokalne.aimwj4sw5.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalne.aui74391230857j54.shop",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-23",
     "sourceID": "src_phishtank"
   },
   {
@@ -7128,12 +7110,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.1259812.top",
-    "pathPrefix": "/oferta/rower-woom-2-fioletowy",
-    "datasetDate": "2026-09-23",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.12k3o1209d.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
@@ -7224,6 +7200,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.3wx93yev38hrw284vdj6.cfd",
+    "pathPrefix": "/oferta/id-ctfz4icuq2-nowy-zegarek-garmin-fenix-sapphire-solar-47mm",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.4769375930296.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-11-28",
@@ -7236,15 +7218,15 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.5537127.rest",
+    "domain": "allegrolokalnie.54341.shop",
     "pathPrefix": "",
-    "datasetDate": "2026-02-26",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.5781852.lat",
+    "domain": "allegrolokalnie.5537127.rest",
     "pathPrefix": "",
-    "datasetDate": "2026-10-29",
+    "datasetDate": "2026-02-26",
     "sourceID": "src_phishtank"
   },
   {
@@ -7305,12 +7287,6 @@
     "domain": "allegrolokalnie.72387525.sbs",
     "pathPrefix": "/oferta/Thule-Velocompact-926-STAN-IDEALNY",
     "datasetDate": "2026-12-09",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.7455436741.cfd",
-    "pathPrefix": "/logowanie/74872",
-    "datasetDate": "2026-11-21",
     "sourceID": "src_phishtank"
   },
   {
@@ -7410,24 +7386,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.84613.top",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-04",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.8563421.lat",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-24",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.856428.top",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-02",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.858151949.lat",
     "pathPrefix": "",
     "datasetDate": "2026-08-08",
@@ -7482,9 +7440,27 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.adawd.top",
+    "pathPrefix": "/oferta/Rtx-4070-ti-super-oc-Gigabyte-16gb",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.addwbss.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.adwdadd.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-16",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.adwddaw.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -7542,12 +7518,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.aukcja-73114667.cfd",
-    "pathPrefix": "/logowanie/74872",
-    "datasetDate": "2026-11-29",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.aukcja-74526142.cfd",
     "pathPrefix": "/oferta/quad-suzuki-polaris-atp-330",
     "datasetDate": "2026-12-17",
@@ -7569,12 +7539,6 @@
     "domain": "allegrolokalnie.aukcja-78451274.cfd",
     "pathPrefix": "/oferta/2020-niewiadow-laweta-br2-dmc2700kg",
     "datasetDate": "2026-11-28",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.aukcja112.shop",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-04",
     "sourceID": "src_phishtank"
   },
   {
@@ -7602,12 +7566,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.awdwa.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-19",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.b892.lat",
     "pathPrefix": "",
     "datasetDate": "2026-12-18",
@@ -7617,12 +7575,6 @@
     "domain": "allegrolokalnie.be44van.cfd",
     "pathPrefix": "/7ux8wr",
     "datasetDate": "2026-12-07",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.bezpiecznaplatnosc24.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-11",
     "sourceID": "src_phishtank"
   },
   {
@@ -7704,12 +7656,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.districtshine.cfd",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-06",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.dk-31431941.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-11-21",
@@ -7776,6 +7722,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.dk-offert345676.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.dk63zw81nm4e.cyou",
     "pathPrefix": "",
     "datasetDate": "2026-10-11",
@@ -7797,12 +7749,6 @@
     "domain": "allegrolokalnie.domena788944.shop",
     "pathPrefix": "",
     "datasetDate": "2026-11-21",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.dspirit.cfd",
-    "pathPrefix": "/p6am8y84",
-    "datasetDate": "2026-12-09",
     "sourceID": "src_phishtank"
   },
   {
@@ -7842,6 +7788,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.ezcap81.sbs",
+    "pathPrefix": "/5b93tajivllwhy",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.fastpop46.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-12-07",
@@ -7860,6 +7812,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.flipasset.sbs",
+    "pathPrefix": "/ce6mtetv",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.flow504.cfd",
     "pathPrefix": "/3tsnjuj9m7d05s",
     "datasetDate": "2026-11-06",
@@ -7869,6 +7827,12 @@
     "domain": "allegrolokalnie.fluid-88.cfd",
     "pathPrefix": "/gh7c2qmbl1xfg",
     "datasetDate": "2026-12-08",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.giant-karma.sbs",
+    "pathPrefix": "/y7oxyr72oadd",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -7968,12 +7932,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.id-289snm302s.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-23",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.id-38247ns4.click",
     "pathPrefix": "",
     "datasetDate": "2026-07-17",
@@ -7983,12 +7941,6 @@
     "domain": "allegrolokalnie.id-hnfj8gzj3f.buzz",
     "pathPrefix": "/hulajnoga-elektryczna-kukirin-/88126",
     "datasetDate": "2026-12-17",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.id-mbhfg7fh2f.buzz",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-05",
     "sourceID": "src_phishtank"
   },
   {
@@ -8358,6 +8310,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.nr2983sn23.lat",
+    "pathPrefix": "/oferta/id-lhhogtgl3-MSI-GeForce-RTX-3080-Gaming-Trio-X-10GB-GDDR6X-uzywana",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.nr76832snb.lat",
     "pathPrefix": "/oferta/id-yp4d6-karta-graficzna-zotac-gaming-geforce-rtx-5060-8gb-gddr7-uzywana-bez-wad",
     "datasetDate": "2026-12-18",
@@ -8415,6 +8373,12 @@
     "domain": "allegrolokalnie.o89042.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-08",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.o900122.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -8523,6 +8487,12 @@
     "domain": "allegrolokalnie.ofert43203.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-13",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.ofert88902.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -8706,6 +8676,18 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.oferta52423.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.oferta52423.sbs",
+    "pathPrefix": "/komputer-do-gier-z-karta-graficzna-rtx-5060-procesorem-ryzen-5-5600-16-gb-pamieci-ram-i-dyskiem-ssd-o-pojemnosci-512-gb/20202770",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.oferta6831.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-11-29",
@@ -8793,12 +8775,6 @@
     "domain": "allegrolokalnie.ogloszeni8734928.sbs",
     "pathPrefix": "/odkurzacz-mobilny-festool-clea/76033",
     "datasetDate": "2026-12-13",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.ogloszenia24.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-26",
     "sourceID": "src_phishtank"
   },
   {
@@ -8904,12 +8880,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.phaselock.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-16",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.pi-4661516.lat",
     "pathPrefix": "",
     "datasetDate": "2026-11-26",
@@ -8949,6 +8919,12 @@
     "domain": "allegrolokalnie.pi-97214921.cfd",
     "pathPrefix": "/oferta/ps5-2-pady-ze-stojakiem-konsola-aaf629f0",
     "datasetDate": "2026-09-17",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.pi-fte.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -9027,6 +9003,18 @@
     "domain": "allegrolokalnie.pl-2138943.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-05",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.pl-234786892348asdbhj.cfd",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.pl-234786892348asdbhj.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -9168,12 +9156,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.pl-943293.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-07-12",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.pl-97312.top",
     "pathPrefix": "/oferta/id-iuaf2-autoklaw-enbio-s-klasy-b",
     "datasetDate": "2026-08-25",
@@ -9282,6 +9264,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.pl-oauth784783673.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.pl-oferta-0731-3941-2931.sbs",
     "pathPrefix": "/playstation-portable/m8ujba1",
     "datasetDate": "2026-11-26",
@@ -9354,6 +9342,18 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.pl-oferta42304069.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.pl-oferta42304069.top",
+    "pathPrefix": "/oferta/id-a7wh90l54y-samsung-galaxy-buds4-pro---nowe-oryginalnie-zapakowane",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.pl-oferta43534.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-11-29",
@@ -9399,12 +9399,6 @@
     "domain": "allegrolokalnie.pl-oferta644901.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-11-29",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.pl-oferta6664.cfd",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-26",
     "sourceID": "src_phishtank"
   },
   {
@@ -9465,12 +9459,6 @@
     "domain": "allegrolokalnie.pl-oferta789638784.cfd",
     "pathPrefix": "/geforce-rtx-5070-ti-eagle-oc-ice/10gec8a43n8y",
     "datasetDate": "2026-12-07",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.pl-oferta842165.cfd",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-26",
     "sourceID": "src_phishtank"
   },
   {
@@ -9630,12 +9618,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.pl-playstation-5-slim-naped.cfd",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-12",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.pl-playstation-5-slim-pad-kable.cfd",
     "pathPrefix": "",
     "datasetDate": "2026-12-12",
@@ -9726,12 +9708,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.pl0194.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-27",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.pl0612.shop",
     "pathPrefix": "",
     "datasetDate": "2026-12-07",
@@ -9756,15 +9732,15 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.pl2059.sbs",
+    "domain": "allegrolokalnie.pl20122026.shop",
     "pathPrefix": "",
-    "datasetDate": "2026-11-29",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.pl23457861378adsghjb.sbs",
-    "pathPrefix": "/dji-osmo-pocket-4-creator-comb/29649",
-    "datasetDate": "2026-12-19",
+    "domain": "allegrolokalnie.pl2059.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-11-29",
     "sourceID": "src_phishtank"
   },
   {
@@ -9986,19 +9962,13 @@
   {
     "domain": "allegrolokalnie.redfalls.sbs",
     "pathPrefix": "",
-    "datasetDate": "2026-12-19",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
     "domain": "allegrolokalnie.redfalls.sbs",
     "pathPrefix": "/otdlxp2v",
     "datasetDate": "2026-12-19",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.rezerwacja242798.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-05",
     "sourceID": "src_phishtank"
   },
   {
@@ -10044,9 +10014,9 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.sbssdbb.top",
+    "domain": "allegrolokalnie.sbsdbbs.top",
     "pathPrefix": "",
-    "datasetDate": "2026-12-15",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -10110,12 +10080,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "allegrolokalnie.smart-97482.cfd",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-30",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "allegrolokalnie.smart-98432.cfd",
     "pathPrefix": "/oferta/husqvarna-automower-450x-5000-m2-robot-koszacy-gps-stacja-komplet-9d8b54c1f500af8913894171e3e91bc2",
     "datasetDate": "2026-09-29",
@@ -10149,6 +10113,18 @@
     "domain": "allegrolokalnie.swswsws.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-11-26",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.tigerswift.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "allegrolokalnie.tigerswift.sbs",
+    "pathPrefix": "/llkifptfos374",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -10206,6 +10182,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "allegrolokalnie.udawd.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "allegrolokalnie.un3.sbs",
     "pathPrefix": "/oait8fsaw4",
     "datasetDate": "2026-12-15",
@@ -10239,12 +10221,6 @@
     "domain": "allegrolokalnie.vudoferta.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "allegrolokalnie.wakacje-2026-49304.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-10",
     "sourceID": "src_phishtank"
   },
   {
@@ -10710,12 +10686,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "anoste.rjvs5783067.pro",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-03",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "anouarchargeur.github.io",
     "pathPrefix": "/unsub.html",
     "datasetDate": "2024-12-02",
@@ -10743,12 +10713,6 @@
     "domain": "anthonyshilllngfor.wixsite.com",
     "pathPrefix": "/my-site",
     "datasetDate": "2024-01-31",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "antillesguyane-bnpparibas.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-13",
     "sourceID": "src_phishtank"
   },
   {
@@ -10941,12 +10905,6 @@
     "domain": "apolloassociatesrealty.com",
     "pathPrefix": "",
     "datasetDate": "2025-11-18",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "apollonweb.webflow.io",
-    "pathPrefix": "",
-    "datasetDate": "2025-08-01",
     "sourceID": "src_phishtank"
   },
   {
@@ -12480,12 +12438,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "app.reeuplazaeninea4p-dadcolaza.com",
-    "pathPrefix": "/front",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "app.rewinate.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-08",
@@ -12561,12 +12513,6 @@
     "domain": "appelennmssconnect.wixsite.com",
     "pathPrefix": "/my-site",
     "datasetDate": "2023-10-11",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "appgallery.ledgerliveapp.lol",
-    "pathPrefix": "",
-    "datasetDate": "2026-05-30",
     "sourceID": "src_phishtank"
   },
   {
@@ -12780,12 +12726,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "aqui-cancelar9.webcindario.com",
-    "pathPrefix": "",
-    "datasetDate": "2023-11-27",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "aqwedp.wtf",
     "pathPrefix": "",
     "datasetDate": "2026-12-09",
@@ -12828,12 +12768,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "aramex.qu-track-au.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "aramex.qw-track-au.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
@@ -12859,12 +12793,6 @@
   },
   {
     "domain": "aramex.track-qo.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-16",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "aramex.track-qp.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-16",
     "sourceID": "src_phishtank"
@@ -12993,12 +12921,6 @@
     "domain": "artehotellima.com",
     "pathPrefix": "/domain.html",
     "datasetDate": "2024-07-24",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "artemius-lab.ru",
-    "pathPrefix": "/indexx.html",
-    "datasetDate": "2025-01-26",
     "sourceID": "src_phishtank"
   },
   {
@@ -14442,12 +14364,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "bafkreibv36fzacm5fiwswmcqflobyz72cwfauk4vt6h62ykofkj2yowtkm.ipfs.dweb.link",
-    "pathPrefix": "",
-    "datasetDate": "2025-08-02",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "bafkreic7572lnt6fesu67iooaoubzt4ydqeeg3lfekigs5mxlimi6lq574.ipfs.dweb.link",
     "pathPrefix": "",
     "datasetDate": "2025-08-19",
@@ -14526,12 +14442,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "bafkreieb4wcvsbxcg4ms3c2nzlie6kz3oykwjgo25ntqqkass7r2vprzge.ipfs.dweb.link",
-    "pathPrefix": "",
-    "datasetDate": "2025-08-14",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "bafkreiedglq4jgcgqoxjap7rswpqoxaepcv6szm47h6koe6uhzhxnrfqhy.ipfs.dweb.link",
     "pathPrefix": "",
     "datasetDate": "2025-06-29",
@@ -14553,12 +14463,6 @@
     "domain": "bafkreiel3no5gilkaxq2q4d5zyw7fg6cp5ad44wvfmh6nm7ebqlifwixi4.ipfs.dweb.link",
     "pathPrefix": "",
     "datasetDate": "2025-08-02",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "bafkreiemrnrgn45nivoakfuqver4edkolhczjklvtql6g55uvekkkw5x5u.ipfs.dweb.link",
-    "pathPrefix": "",
-    "datasetDate": "2025-08-07",
     "sourceID": "src_phishtank"
   },
   {
@@ -15282,12 +15186,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "bestchange.ru-list.top",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-19",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "betg366.start.page",
     "pathPrefix": "",
     "datasetDate": "2022-12-31",
@@ -15483,6 +15381,12 @@
     "domain": "bilightonline.com",
     "pathPrefix": "",
     "datasetDate": "2022-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "binance.crn452t99.support",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -19755,12 +19659,6 @@
     "domain": "bit.ly",
     "pathPrefix": "/3ynqq9j",
     "datasetDate": "2024-09-30",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "bit.ly",
-    "pathPrefix": "/3yoBYJh",
-    "datasetDate": "2024-08-06",
     "sourceID": "src_phishtank"
   },
   {
@@ -24960,6 +24858,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "blinkinklab.cfd",
+    "pathPrefix": "/review/fhXUuo9r",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "blinq.me",
     "pathPrefix": "/cmj1t4b160azas60mxz1vkybh",
     "datasetDate": "2026-01-09",
@@ -25068,12 +24972,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "bn-crpersonasvirtual.sysmtcr.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-04",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "bnc-eic7.onrender.com",
     "pathPrefix": "/index.html",
     "datasetDate": "2026-12-16",
@@ -25155,12 +25053,6 @@
     "domain": "bncrmonitoreo-fi.bolt.host",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "bnctetlin.thsite.top",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2026-12-10",
     "sourceID": "src_phishtank"
   },
   {
@@ -25263,12 +25155,6 @@
     "domain": "bonailspatra.gr",
     "pathPrefix": "/services",
     "datasetDate": "2025-05-21",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "bondessencecaderf.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -25392,12 +25278,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "boutru.grv4571134.pro",
-    "pathPrefix": "",
-    "datasetDate": "2026-09-17",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "bowkwpoedjjeodkkseksdnkdnfndnebebbdbdbndjdnd.ttrbru.eu.org",
     "pathPrefix": "",
     "datasetDate": "2024-04-30",
@@ -25497,12 +25377,6 @@
     "domain": "bradesco-veloe.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-17",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "bradesco.acessonetempresas.click",
-    "pathPrefix": "/access.php",
-    "datasetDate": "2026-12-08",
     "sourceID": "src_phishtank"
   },
   {
@@ -26028,12 +25902,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "bradescobia.acesso-seguro.app",
-    "pathPrefix": "",
-    "datasetDate": "2026-05-28",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "bradescocartoes.suportedigital.workers.dev",
     "pathPrefix": "",
     "datasetDate": "2026-12-19",
@@ -26281,12 +26149,6 @@
   },
   {
     "domain": "brt-aev.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-01",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-aex.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-01",
     "sourceID": "src_phishtank"
@@ -26604,12 +26466,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-ecu.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-eio.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-14",
@@ -26671,12 +26527,6 @@
   },
   {
     "domain": "brt-est.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-esu.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-11",
     "sourceID": "src_phishtank"
@@ -26748,12 +26598,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-evs.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-evt.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-11",
@@ -26814,12 +26658,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-ga.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-01",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-gb.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-01",
@@ -26869,12 +26707,6 @@
   },
   {
     "domain": "brt-hv.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-11-30",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-hw.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-11-30",
     "sourceID": "src_phishtank"
@@ -26958,12 +26790,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-nax.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-07",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-naz.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-07",
@@ -27030,12 +26856,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-nsi.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-09",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-nsz.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-07",
@@ -27078,12 +26898,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-oed.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-oei.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-15",
@@ -27111,18 +26925,6 @@
     "domain": "brt-oev.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-oex.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-oh.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-11-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -27204,12 +27006,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-ra.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-11-24",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-rca.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-14",
@@ -27234,21 +27030,9 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-rcv.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-rcx.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-rua.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-17",
     "sourceID": "src_phishtank"
   },
   {
@@ -27408,12 +27192,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-rzu.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-18",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-rzv.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-18",
@@ -27439,12 +27217,6 @@
   },
   {
     "domain": "brt-sai.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-03",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-san.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-03",
     "sourceID": "src_phishtank"
@@ -27642,12 +27414,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "brt-zax.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-04",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "brt-zp.cyou",
     "pathPrefix": "/it",
     "datasetDate": "2026-11-12",
@@ -27679,12 +27445,6 @@
   },
   {
     "domain": "brt-zsu.eu.cc",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-12-04",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "brt-zsv.eu.cc",
     "pathPrefix": "/it",
     "datasetDate": "2026-12-04",
     "sourceID": "src_phishtank"
@@ -27846,6 +27606,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "bt-internet-106744.weeblysite.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "bt-internet-mail-106245.weeblysite.com",
     "pathPrefix": "",
     "datasetDate": "2026-11-23",
@@ -27957,6 +27723,12 @@
     "domain": "btc089.77768.cc",
     "pathPrefix": "",
     "datasetDate": "2026-03-05",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "btc2pay.icu",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -28107,6 +27879,12 @@
     "domain": "btinternet1.durablesites.com",
     "pathPrefix": "/unpublished",
     "datasetDate": "2025-10-24",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "btinternetsddfgfh.weeblysite.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -29241,12 +29019,6 @@
     "domain": "capable-page-935019.framer.app",
     "pathPrefix": "",
     "datasetDate": "2026-05-21",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "capitalai.shop",
-    "pathPrefix": "/de",
-    "datasetDate": "2026-11-12",
     "sourceID": "src_phishtank"
   },
   {
@@ -31440,6 +31212,18 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "consultation-doctolib.bolt.host",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "consultation-doctolib.bolt.host",
+    "pathPrefix": "/index.html",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "consultazionedigitale1pec.tempurl.host",
     "pathPrefix": "/IT/loading.html",
     "datasetDate": "2026-10-30",
@@ -31914,12 +31698,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "creditaqui21.webcindario.com",
-    "pathPrefix": "",
-    "datasetDate": "2025-12-22",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "creditas-zb.sentry.io",
     "pathPrefix": "/auth/login",
     "datasetDate": "2023-03-23",
@@ -32049,6 +31827,12 @@
     "domain": "cryptotrezorvault.gitbook.io",
     "pathPrefix": "/us",
     "datasetDate": "2026-09-27",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "cryptovortex.cfd",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -32445,6 +32229,12 @@
     "domain": "d3kuse4dk8esyh.cloudfront.net",
     "pathPrefix": "/gx/index.html",
     "datasetDate": "2026-11-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "d3mljd9vq1hfti.cloudfront.net",
+    "pathPrefix": "/serverweborg/cube.html",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -32923,12 +32713,6 @@
   },
   {
     "domain": "demo3.cloudwp.dev",
-    "pathPrefix": "/trial-4584uztu/acceder",
-    "datasetDate": "2023-01-09",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "demo3.cloudwp.dev",
     "pathPrefix": "/trial-603tx054/swiss",
     "datasetDate": "2023-01-10",
     "sourceID": "src_phishtank"
@@ -32961,12 +32745,6 @@
     "domain": "denvacarrie46.wixsite.com",
     "pathPrefix": "/my-site",
     "datasetDate": "2023-06-28",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "denzay.com.tr",
-    "pathPrefix": "/it",
-    "datasetDate": "2026-01-07",
     "sourceID": "src_phishtank"
   },
   {
@@ -33033,12 +32811,6 @@
     "domain": "designloop.cc",
     "pathPrefix": "/doz/invite",
     "datasetDate": "2026-11-20",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "desktop-clienthelp.wixstudio.com",
-    "pathPrefix": "/en-us",
-    "datasetDate": "2026-07-11",
     "sourceID": "src_phishtank"
   },
   {
@@ -33186,12 +32958,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "dfranco.eng.br",
-    "pathPrefix": "/SPT",
-    "datasetDate": "2026-10-20",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "dg.gaderon.online",
     "pathPrefix": "/gananet",
     "datasetDate": "2026-12-08",
@@ -33207,12 +32973,6 @@
     "domain": "dgfoodsnet.myportfolio.com",
     "pathPrefix": "",
     "datasetDate": "2022-01-20",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "dglingxiu.com",
-    "pathPrefix": "/fukuoku",
-    "datasetDate": "2026-12-13",
     "sourceID": "src_phishtank"
   },
   {
@@ -35142,12 +34902,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "dpdlocotp.top",
-    "pathPrefix": "/com",
-    "datasetDate": "2026-05-17",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "dpdlocouv.top",
     "pathPrefix": "/com",
     "datasetDate": "2026-05-17",
@@ -36096,12 +35850,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "eew-petrichor.cfd",
-    "pathPrefix": "/review/RxEwqa0T",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "eew-susurrus.cfd",
     "pathPrefix": "/review/hVQqIaac",
     "datasetDate": "2026-12-11",
@@ -36384,6 +36132,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "emanueldecorators.com",
+    "pathPrefix": "/review/y9J8oIaT",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "emaze.me",
     "pathPrefix": "/espace-postalecb.bp",
     "datasetDate": "2023-04-20",
@@ -36564,12 +36318,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "encinterativa.com.br",
-    "pathPrefix": "/homolog/picpay-cards",
-    "datasetDate": "2024-05-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "encryptdrive.booogle.net",
     "pathPrefix": "",
     "datasetDate": "2019-11-24",
@@ -36732,12 +36480,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "envoi-retrait-confirmation-filiale.bolt.host",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "epasacv.com",
     "pathPrefix": "/lindex.php",
     "datasetDate": "2025-07-24",
@@ -36864,12 +36606,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "eprime-membre.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-03",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "eprime-relation-facture.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-10",
@@ -36939,12 +36675,6 @@
     "domain": "erisavino-de.online",
     "pathPrefix": "",
     "datasetDate": "2026-12-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "erp.ed-intra.com",
-    "pathPrefix": "/.git/info",
-    "datasetDate": "2026-08-07",
     "sourceID": "src_phishtank"
   },
   {
@@ -37131,12 +36861,6 @@
     "domain": "etherwallet.mobilelab.vn",
     "pathPrefix": "",
     "datasetDate": "2023-01-23",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "ethprifi.com",
-    "pathPrefix": "/blog/HsA15eGIQ5",
-    "datasetDate": "2026-09-12",
     "sourceID": "src_phishtank"
   },
   {
@@ -38688,6 +38412,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "exchangeexpress.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "exclusivoprestamopersonal.lat",
     "pathPrefix": "",
     "datasetDate": "2026-12-08",
@@ -38910,12 +38640,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "exudos-eng.wixstudio.com",
-    "pathPrefix": "/en-us",
-    "datasetDate": "2026-06-20",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "exurhwsjte3ukq47zuts4rorwxvcgosk6nx5slzx5wchrcj4hpdq.arweave.net",
     "pathPrefix": "/JekT2kmZN0VDn80nLkXRteojOkrzb9kvN-2EeIk8O8c",
     "datasetDate": "2024-12-12",
@@ -39132,12 +38856,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "faf-cuni-cz.bdpf-pf.online",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-10",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "fainege.com",
     "pathPrefix": "",
     "datasetDate": "2026-09-15",
@@ -39168,12 +38886,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "fang.domici5783486.pro",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-17",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "fango-vf.com",
     "pathPrefix": "/voice/zimbre.html",
     "datasetDate": "2024-09-03",
@@ -39186,12 +38898,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "faranaisaba.cayeuxvinc.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-10",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "faraway-misty-sparrow-4cji6v.teleporthq.app",
     "pathPrefix": "",
     "datasetDate": "2025-07-27",
@@ -39201,12 +38907,6 @@
     "domain": "farmersend.com",
     "pathPrefix": "/balling",
     "datasetDate": "2024-08-07",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "farmrio-site.vercel.app",
-    "pathPrefix": "/colecao",
-    "datasetDate": "2026-01-23",
     "sourceID": "src_phishtank"
   },
   {
@@ -39297,6 +38997,12 @@
     "domain": "fenzgard.com",
     "pathPrefix": "",
     "datasetDate": "2022-10-17",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "ferma1.top",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -39519,6 +39225,12 @@
     "domain": "finfo1-65tw.bolt.host",
     "pathPrefix": "",
     "datasetDate": "2026-12-13",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "firstbtc.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -41760,12 +41472,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "fqtjw.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-23",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "fr-empty-voice-330d.2415054122105.workers.dev",
     "pathPrefix": "/loading",
     "datasetDate": "2026-08-09",
@@ -41796,15 +41502,21 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "france-sire.com",
-    "pathPrefix": "/videocourses.php/article-lessentiel-46050-deces_de_lilian_franzel.php",
-    "datasetDate": "2026-05-29",
+    "domain": "france-registre.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "francelio.cloud",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-15",
+    "domain": "france-registre.com",
+    "pathPrefix": "/ei-dynamic.html",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "france-sire.com",
+    "pathPrefix": "/videocourses.php/article-lessentiel-46050-deces_de_lilian_franzel.php",
+    "datasetDate": "2026-05-29",
     "sourceID": "src_phishtank"
   },
   {
@@ -41835,12 +41547,6 @@
     "domain": "free-5285816.webadorsite.com",
     "pathPrefix": "",
     "datasetDate": "2024-07-15",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "free-5479882.webadorsite.com",
-    "pathPrefix": "",
-    "datasetDate": "2024-09-09",
     "sourceID": "src_phishtank"
   },
   {
@@ -42072,19 +41778,7 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "fukuoka.ordenadoresyperifericos.com",
-    "pathPrefix": "/fukuoku",
-    "datasetDate": "2026-12-16",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "fukuoka.patinetasymoda.com",
-    "pathPrefix": "/fukuoku",
-    "datasetDate": "2026-12-16",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "fukuoka.pengshuozhichang.com",
     "pathPrefix": "/fukuoku",
     "datasetDate": "2026-12-16",
     "sourceID": "src_phishtank"
@@ -42285,12 +41979,6 @@
     "domain": "g81ykq.webwave.dev",
     "pathPrefix": "",
     "datasetDate": "2024-03-06",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "g8pbjp.icu",
-    "pathPrefix": "/o/ob8hd",
-    "datasetDate": "2026-12-14",
     "sourceID": "src_phishtank"
   },
   {
@@ -42807,12 +42495,6 @@
     "domain": "get-all-information-for-blue.surge.sh",
     "pathPrefix": "",
     "datasetDate": "2026-08-01",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "get-ledgrstart.wixstudio.com",
-    "pathPrefix": "/us-en",
-    "datasetDate": "2026-05-26",
     "sourceID": "src_phishtank"
   },
   {
@@ -43422,6 +43104,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "gogoxuni.com",
+    "pathPrefix": "/pass/ctgf",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "golden-wealth-471939.framer.app",
     "pathPrefix": "",
     "datasetDate": "2026-05-27",
@@ -43928,12 +43616,6 @@
   {
     "domain": "gtpc6.com",
     "pathPrefix": "/smpserva",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "gtpd7.com",
-    "pathPrefix": "",
     "datasetDate": "2026-12-11",
     "sourceID": "src_phishtank"
   },
@@ -44862,12 +44544,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "hostingwidenet.com",
-    "pathPrefix": "/17640d61812d652c800/2b-4291842-17983952-265531-18810-",
-    "datasetDate": "2026-12-01",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "hostrix.biz",
     "pathPrefix": "/post/data",
     "datasetDate": "2026-10-30",
@@ -45618,12 +45294,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "icloudvsmapalocaliza.click",
-    "pathPrefix": "/isignesp.php",
-    "datasetDate": "2026-11-18",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "icpvn.com",
     "pathPrefix": "",
     "datasetDate": "2026-11-24",
@@ -45693,6 +45363,12 @@
     "domain": "idspectrum-email-update-s.weeblysite.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-01",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "idspectrum-mail-customers.weeblysite.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -46506,12 +46182,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "inpost.web-portal.sbs",
-    "pathPrefix": "/pl/paczka",
-    "datasetDate": "2026-12-13",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "inrestripost.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-03-18",
@@ -46608,12 +46278,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "interactlvebrokers.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-23",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "interacty.me",
     "pathPrefix": "/projects/4a9f6b180be4b5da",
     "datasetDate": "2025-10-27",
@@ -46665,12 +46329,6 @@
     "domain": "internacional.ws",
     "pathPrefix": "",
     "datasetDate": "2026-12-19",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "internacionalahoaaaaa.z9.web.core.windows.net",
-    "pathPrefix": "",
-    "datasetDate": "2026-02-24",
     "sourceID": "src_phishtank"
   },
   {
@@ -46821,6 +46479,12 @@
     "domain": "ioapps-starts-trecor.wixstudio.com",
     "pathPrefix": "/en-us",
     "datasetDate": "2026-06-14",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "iokaine-ogoszenie83256736.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -47988,12 +47652,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "ipkonlinesecure.blitzschutztechnik-laetsch.de",
-    "pathPrefix": "/login.php",
-    "datasetDate": "2026-10-29",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "ipkooactionn.zohodesk.ca",
     "pathPrefix": "/portal/ipkooactionn",
     "datasetDate": "2026-10-27",
@@ -48702,12 +48360,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "jesuscarlos6554-eng.github.io",
-    "pathPrefix": "/jess",
-    "datasetDate": "2026-12-08",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "jevuwim.ddnss.org",
     "pathPrefix": "/pareh",
     "datasetDate": "2026-10-13",
@@ -48909,12 +48561,6 @@
     "domain": "jonath.co.uk",
     "pathPrefix": "/htdocs/blog",
     "datasetDate": "2026-03-06",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "jornaldapraia.net",
-    "pathPrefix": "/Adobe_Installer.html",
-    "datasetDate": "2026-11-11",
     "sourceID": "src_phishtank"
   },
   {
@@ -49386,12 +49032,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "kamoguva.home-webserver.de",
-    "pathPrefix": "/ukinu",
-    "datasetDate": "2026-10-13",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "kapoorautomobile.in",
     "pathPrefix": "",
     "datasetDate": "2026-04-11",
@@ -49818,12 +49458,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "kleinanzeigen.nmgdfjd.com",
-    "pathPrefix": "/1314399",
-    "datasetDate": "2026-07-18",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "kleinanzelgen-verify.yiwu6666.com",
     "pathPrefix": "/Zg5zgW",
     "datasetDate": "2026-04-29",
@@ -49857,12 +49491,6 @@
     "domain": "klelnanzeigen-deutch.cytx1118.com",
     "pathPrefix": "/KoQuZ1Fkw9",
     "datasetDate": "2026-06-13",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "klelnanzeigen-deutch.eingang-status.info",
-    "pathPrefix": "/getpaymentm/213322420",
-    "datasetDate": "2026-08-05",
     "sourceID": "src_phishtank"
   },
   {
@@ -50079,6 +49707,12 @@
     "domain": "ksk-nord.de",
     "pathPrefix": "",
     "datasetDate": "2024-10-14",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "ksw365.com",
+    "pathPrefix": "/wh2twvpr",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -70854,12 +70488,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "lidllcs.shop",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-13",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "lien--desouscription-com.cdn.ampproject.org",
     "pathPrefix": "/c/s",
     "datasetDate": "2026-12-16",
@@ -71151,12 +70779,6 @@
     "domain": "link-matamask.teachable.com",
     "pathPrefix": "",
     "datasetDate": "2025-01-30",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "link-pv-redirection.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-10-13",
     "sourceID": "src_phishtank"
   },
   {
@@ -72798,12 +72420,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "liveapp-ledzer.wixstudio.com",
-    "pathPrefix": "/usen",
-    "datasetDate": "2026-06-02",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "liveledger.created.app",
     "pathPrefix": "",
     "datasetDate": "2026-07-31",
@@ -73458,12 +73074,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "lohtragenz-ai.net",
-    "pathPrefix": "/de",
-    "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "lohtragenz-ch.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-14",
@@ -73623,12 +73233,6 @@
     "domain": "loutard.direc4570521.pro",
     "pathPrefix": "",
     "datasetDate": "2026-11-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "lovable-absolute-907966.framer.app",
-    "pathPrefix": "",
-    "datasetDate": "2026-10-30",
     "sourceID": "src_phishtank"
   },
   {
@@ -73965,12 +73569,6 @@
     "domain": "madexpro.com.ar",
     "pathPrefix": "/CardOnline",
     "datasetDate": "2025-12-12",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "magalu-oficial.github.io",
-    "pathPrefix": "/Magazine-Luiza-",
-    "datasetDate": "2026-12-09",
     "sourceID": "src_phishtank"
   },
   {
@@ -74313,12 +73911,6 @@
     "domain": "malivraison-mrelay-be.com",
     "pathPrefix": "",
     "datasetDate": "2026-11-04",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "malouk.oblg5783104.pro",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-06",
     "sourceID": "src_phishtank"
   },
   {
@@ -74688,12 +74280,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "matsui-cpld.cfd",
-    "pathPrefix": "/review/LtRuy1VJ",
-    "datasetDate": "2026-11-23",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "matsui-dm.cfd",
     "pathPrefix": "/review/djiwfujkwa",
     "datasetDate": "2026-11-16",
@@ -74745,12 +74331,6 @@
     "domain": "maurocamacho12.myportfolio.com",
     "pathPrefix": "",
     "datasetDate": "2023-02-26",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "maverif01.com",
-    "pathPrefix": "/ug8ked",
-    "datasetDate": "2026-12-17",
     "sourceID": "src_phishtank"
   },
   {
@@ -74823,12 +74403,6 @@
     "domain": "maxis-al.shop",
     "pathPrefix": "/max",
     "datasetDate": "2026-11-17",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "maxis-cc.web.id",
-    "pathPrefix": "/max",
-    "datasetDate": "2026-10-23",
     "sourceID": "src_phishtank"
   },
   {
@@ -74925,12 +74499,6 @@
     "domain": "maxis-ly.my.id",
     "pathPrefix": "/max",
     "datasetDate": "2026-11-28",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "maxis-ms.biz.id",
-    "pathPrefix": "/max",
-    "datasetDate": "2026-11-21",
     "sourceID": "src_phishtank"
   },
   {
@@ -75435,12 +75003,6 @@
     "domain": "merry-dasik-02adea.netlify.app",
     "pathPrefix": "/mkl.html",
     "datasetDate": "2026-07-24",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "merry-holly-pressure-gore.trycloudflare.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-18",
     "sourceID": "src_phishtank"
   },
   {
@@ -76032,6 +75594,18 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "microsoft-customer-center.gitbook.io",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "microsoft-customer-center.gitbook.io",
+    "pathPrefix": "/microsoft-customer-center-docs",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "microsoft.dropcloud.it",
     "pathPrefix": "/accountmicrosoft365/security",
     "datasetDate": "2026-02-11",
@@ -76137,12 +75711,6 @@
     "domain": "mijn.overheid.nl.bc1qpxjll7nf4fh96m6gztpdmyp8f03tt4mg0pwnpr.solucionatica.com.br",
     "pathPrefix": "/berichtenbox.php",
     "datasetDate": "2026-04-13",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "mijn.overheid.nl.berichtenbox.bc1q67q5svx0t8r3vl4fy26qeycfv0tz58508ltvk7.querenciagrill.com.br",
-    "pathPrefix": "/berichtenbox.html",
-    "datasetDate": "2026-12-02",
     "sourceID": "src_phishtank"
   },
   {
@@ -76293,12 +75861,6 @@
     "domain": "miracluvez.world",
     "pathPrefix": "",
     "datasetDate": "2026-12-07",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "miradazeb000arubaba123invoce.cfolks.pl",
-    "pathPrefix": "/wp-content/fahc",
-    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -76503,12 +76065,6 @@
     "domain": "mj8523.craftum.io",
     "pathPrefix": "",
     "datasetDate": "2026-12-02",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "mjaffee.myportfolio.com",
-    "pathPrefix": "",
-    "datasetDate": "2023-02-27",
     "sourceID": "src_phishtank"
   },
   {
@@ -76806,12 +76362,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "mondialtransporteur.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-17",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "monespace01.com",
     "pathPrefix": "/5tynbei",
     "datasetDate": "2026-12-08",
@@ -77094,12 +76644,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "mrrelivraison-moncolis.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-10-30",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "ms-canis.securen.net",
     "pathPrefix": "",
     "datasetDate": "2024-07-05",
@@ -77244,9 +76788,9 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "mundodecanjes.click",
-    "pathPrefix": "/bac.pa",
-    "datasetDate": "2026-11-18",
+    "domain": "multival.site",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -77460,6 +77004,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "my-maintenance-verification-103420.weeblysite.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "my-maintenance-verification-105545.weeblysite.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-19",
@@ -77652,12 +77202,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "mybooking-64.co",
-    "pathPrefix": "/b/GB3xMcOMJ6a6DsPZ93lHCQ",
-    "datasetDate": "2026-11-29",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "mybooking-com.vercel.app",
     "pathPrefix": "/login",
     "datasetDate": "2026-05-02",
@@ -77832,12 +77376,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "myluckydeals.ink",
-    "pathPrefix": "/mld124nsc",
-    "datasetDate": "2026-06-16",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "mymaxis-i.eu.cc",
     "pathPrefix": "/max",
     "datasetDate": "2026-12-03",
@@ -77937,12 +77475,6 @@
     "domain": "myportal.qmagnaindia.com",
     "pathPrefix": "/assets/backend",
     "datasetDate": "2026-02-11",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "myppl-ppl-id.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-10-27",
     "sourceID": "src_phishtank"
   },
   {
@@ -78486,12 +78018,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "nejudehu.duckdns.org",
-    "pathPrefix": "/bepi",
-    "datasetDate": "2026-10-13",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "neogamma.loader.jp",
     "pathPrefix": "/pge-pl927910710/pages",
     "datasetDate": "2026-04-10",
@@ -78542,12 +78068,6 @@
   {
     "domain": "netempresa-atualizar.online",
     "pathPrefix": "",
-    "datasetDate": "2026-12-16",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "netempresa.atualizacaoonline.digital",
-    "pathPrefix": "/bradesco",
     "datasetDate": "2026-12-16",
     "sourceID": "src_phishtank"
   },
@@ -78753,12 +78273,6 @@
     "domain": "new-web3-exdoss.teachable.com",
     "pathPrefix": "/p/home",
     "datasetDate": "2025-12-31",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "new.atsspb.ru",
-    "pathPrefix": "/zone.ee/login.php",
-    "datasetDate": "2024-02-12",
     "sourceID": "src_phishtank"
   },
   {
@@ -86340,6 +85854,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "obmenmoney.icu",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "obvious-exceptions-950139.framer.app",
     "pathPrefix": "",
     "datasetDate": "2026-05-20",
@@ -86610,12 +86130,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "ok.ujmmji.cyou",
-    "pathPrefix": "",
-    "datasetDate": "2026-05-02",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "ok.uz.ua",
     "pathPrefix": "/0t",
     "datasetDate": "2023-02-21",
@@ -86736,12 +86250,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "olx.allegrolokalnie.xyz",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-08",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "olx.aukcja8279.shop",
     "pathPrefix": "",
     "datasetDate": "2026-11-09",
@@ -86808,12 +86316,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "olx.mojapacska-poi.cfd",
-    "pathPrefix": "/orders/741442ed",
-    "datasetDate": "2026-08-28",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "olx.nbbnbn.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-19",
@@ -86826,15 +86328,9 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "olx.o30303040.sbs",
+    "domain": "olx.o900122.sbs",
     "pathPrefix": "",
-    "datasetDate": "2026-11-19",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "olx.o89042.sbs",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-08",
+    "datasetDate": "2026-12-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -86982,12 +86478,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "olx.postdot.top",
-    "pathPrefix": "/samsung-galaxy-s24-ultra-256gb/lk20m6whypl3",
-    "datasetDate": "2026-12-11",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "olx.posthost.cyou",
     "pathPrefix": "",
     "datasetDate": "2026-12-13",
@@ -86997,12 +86487,6 @@
     "domain": "olx.posthost.top",
     "pathPrefix": "/karta-graficzna-nvidia-geforce-r/ntucdo7dppmh",
     "datasetDate": "2026-12-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "olx.postlots.top",
-    "pathPrefix": "/google-pixel-10-pro-xl-256-gb-ob/1y1hd9rv45z7",
-    "datasetDate": "2026-12-07",
     "sourceID": "src_phishtank"
   },
   {
@@ -87069,6 +86553,12 @@
     "domain": "olx.transakcja-eu-901329.sbs",
     "pathPrefix": "",
     "datasetDate": "2026-12-16",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "olx.udawd.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -88182,12 +87672,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "paket-colis-confirmation-ch.bolt.host",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2026-12-01",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "palikakolika.wpenginepowered.com",
     "pathPrefix": "/Punktum/43e23.htm",
     "datasetDate": "2024-11-23",
@@ -88245,12 +87729,6 @@
     "domain": "papeleriadelnorte.com.ar",
     "pathPrefix": "",
     "datasetDate": "2023-11-16",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "paquets-pro.com",
-    "pathPrefix": "/index.php",
-    "datasetDate": "2025-03-03",
     "sourceID": "src_phishtank"
   },
   {
@@ -88320,12 +87798,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "pascal.grv461498.pro",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-12",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "pascal.jpod5783467.pro",
     "pathPrefix": "",
     "datasetDate": "2026-11-16",
@@ -88365,12 +87837,6 @@
     "domain": "patient-herring-141107.framer.app",
     "pathPrefix": "",
     "datasetDate": "2026-11-26",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "patientswelcomea.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-27",
     "sourceID": "src_phishtank"
   },
   {
@@ -89568,12 +89034,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "portal.geralisensao.digital",
-    "pathPrefix": "/acesso/aguardando",
-    "datasetDate": "2026-11-18",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "portal.poliskantini.com",
     "pathPrefix": "/pt",
     "datasetDate": "2026-11-17",
@@ -89611,12 +89071,6 @@
   },
   {
     "domain": "portal.u24netempresa.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "portal.u25netempresa.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-10",
     "sourceID": "src_phishtank"
@@ -89757,6 +89211,12 @@
     "domain": "ports68ma-verification13.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-08-09",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "poshmark.3682941.shop",
+    "pathPrefix": "/183250184",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -89991,12 +89451,6 @@
     "domain": "prcjxet.web.app",
     "pathPrefix": "/youdeemx/index.html",
     "datasetDate": "2022-10-20",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "prd1-stpmex.life",
-    "pathPrefix": "/spei/login",
-    "datasetDate": "2026-08-05",
     "sourceID": "src_phishtank"
   },
   {
@@ -90380,7 +89834,7 @@
   {
     "domain": "prime-assistance.com",
     "pathPrefix": "",
-    "datasetDate": "2026-11-30",
+    "datasetDate": "2026-11-29",
     "sourceID": "src_phishtank"
   },
   {
@@ -90411,12 +89865,6 @@
     "domain": "prime-factu-43.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-05",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "prime-factu-7.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-06",
     "sourceID": "src_phishtank"
   },
   {
@@ -90516,12 +89964,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "primeservicesfilms.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-10-31",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "primestreamingtv.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-04",
@@ -90537,12 +89979,6 @@
     "domain": "primevideo-annuel.kimi.page",
     "pathPrefix": "",
     "datasetDate": "2026-12-07",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "primevideoamazon.myminfin-idaccount.org",
-    "pathPrefix": "",
-    "datasetDate": "2026-08-02",
     "sourceID": "src_phishtank"
   },
   {
@@ -92274,12 +91710,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "pub-3d0d2463275146329319b0ae11369bf8.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-07-31",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "pub-3df12b342ce3400ca173c3fcf972e70c.r2.dev",
     "pathPrefix": "/usa/index.html",
     "datasetDate": "2024-03-09",
@@ -93642,12 +93072,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "pub-7bf87d5dcf1a43f5a4c9be223b794bc0.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2025-05-28",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "pub-7c40a55864fd4d4c9dab709154478f5e.r2.dev",
     "pathPrefix": "/indexWbm.html",
     "datasetDate": "2024-01-29",
@@ -93663,12 +93087,6 @@
     "domain": "pub-7d27dc40a90f4b4ea66ac0981b9ecc36.r2.dev",
     "pathPrefix": "/dfppt30822.html",
     "datasetDate": "2024-03-12",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "pub-7d6aeb250e2f4b80b7b4163933796b27.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2025-02-07",
     "sourceID": "src_phishtank"
   },
   {
@@ -93705,12 +93123,6 @@
     "domain": "pub-7f5f6f29ccf64c6189d7ebb9ce6e5ed4.r2.dev",
     "pathPrefix": "/acer.html",
     "datasetDate": "2024-06-13",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "pub-7f9566bc962f46ababa614bcd702d677.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-09-28",
     "sourceID": "src_phishtank"
   },
   {
@@ -93825,12 +93237,6 @@
     "domain": "pub-852d349dab374f1cadb6988fb691dada.r2.dev",
     "pathPrefix": "/index.html",
     "datasetDate": "2024-06-30",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "pub-8580081af55240e892c6b1ee029c6c6f.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-08-14",
     "sourceID": "src_phishtank"
   },
   {
@@ -94128,12 +93534,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "pub-934f2b0a15d0444a8df2794452d3fc8a.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-06-10",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "pub-9416c57b49594425848ca0b669b690bb.r2.dev",
     "pathPrefix": "/index.html",
     "datasetDate": "2024-05-13",
@@ -94161,12 +93561,6 @@
     "domain": "pub-95afdba016914f1e810782b54f87b561.r2.dev",
     "pathPrefix": "/outlook.office.com:mail:7634-3434-234-2324-azure4324-office3653-7644-4443-434-344 3883%.html",
     "datasetDate": "2024-04-01",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "pub-95bd590e54fb40208b3b5fb6af1e82bf.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-08-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -95370,12 +94764,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "pub-d477ef7483a9463f8c8d77797c65b3ca.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-06-17",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "pub-d58576f3726143a2a21716232e171db3.r2.dev",
     "pathPrefix": "/loggwbm/index.html",
     "datasetDate": "2024-07-20",
@@ -95862,12 +95250,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "pub-ed63458a17e048da8587e5eb322d4fa7.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-08-27",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "pub-ed9a7c303a65428b82f6089516d7fd71.r2.dev",
     "pathPrefix": "/yudhger.html",
     "datasetDate": "2023-07-19",
@@ -96153,12 +95535,6 @@
     "domain": "pub-f7f3d109f218460aa479f325c6f66dcd.r2.dev",
     "pathPrefix": "/roundcube3.html",
     "datasetDate": "2023-11-18",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "pub-f7fc0aa7381e47d1a8546ee27e313c07.r2.dev",
-    "pathPrefix": "/index.html",
-    "datasetDate": "2024-08-05",
     "sourceID": "src_phishtank"
   },
   {
@@ -117723,12 +117099,6 @@
     "domain": "qr-2dcode.com",
     "pathPrefix": "",
     "datasetDate": "2026-11-28",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "qr-atd.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-27",
     "sourceID": "src_phishtank"
   },
   {
@@ -146178,12 +145548,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "qyxzsds.com",
-    "pathPrefix": "/info/hsgbkigege",
-    "datasetDate": "2026-04-04",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "qzbhja.webwave.dev",
     "pathPrefix": "",
     "datasetDate": "2024-07-15",
@@ -146478,12 +145842,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "rb.gy",
-    "pathPrefix": "/imw4a1",
-    "datasetDate": "2026-06-12",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "rbiddeals.com",
     "pathPrefix": "",
     "datasetDate": "2026-12-15",
@@ -146688,12 +146046,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "realskypotolki.ru",
-    "pathPrefix": "/wp-content/languages",
-    "datasetDate": "2025-07-27",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "realtoolfora.carrd.co",
     "pathPrefix": "",
     "datasetDate": "2024-04-16",
@@ -146841,12 +146193,6 @@
     "domain": "redegigafibra.kinghost.net",
     "pathPrefix": "",
     "datasetDate": "2026-02-19",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "redehv-consulta.vercel.app",
-    "pathPrefix": "/funil/1",
-    "datasetDate": "2026-10-23",
     "sourceID": "src_phishtank"
   },
   {
@@ -147066,6 +146412,18 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "relais-inpost.bolt.host",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "relais-inpost.bolt.host",
+    "pathPrefix": "/index.html",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "relais-pickupstation.com",
     "pathPrefix": "/index",
     "datasetDate": "2026-04-28",
@@ -147174,6 +146532,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "renzhichuqiang.cfd",
+    "pathPrefix": "/review/p428PLny",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "replay.dropbox.com",
     "pathPrefix": "/share/fGmMDLwyzDTGxPY8",
     "datasetDate": "2025-11-04",
@@ -147225,12 +146589,6 @@
     "domain": "request-help.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-10-05",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "requisito.webexclusive-plataformadigital.click",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-10",
     "sourceID": "src_phishtank"
   },
   {
@@ -147297,12 +146655,6 @@
     "domain": "respondto.forms.app",
     "pathPrefix": "/scottreiske/application",
     "datasetDate": "2024-02-16",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "respondto.forms.app",
-    "pathPrefix": "/serviceupdate1",
-    "datasetDate": "2024-01-30",
     "sourceID": "src_phishtank"
   },
   {
@@ -147471,12 +146823,6 @@
     "domain": "retractations-prime.com",
     "pathPrefix": "/vos-commandes",
     "datasetDate": "2026-09-18",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "retrait-colis-poste-suisse.bolt.host",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-30",
     "sourceID": "src_phishtank"
   },
   {
@@ -147918,12 +147264,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "riactivfattura-dominitnum110989.rac.com.co",
-    "pathPrefix": "/pan/47c5380796cbd52f3e1896a7b2415fde",
-    "datasetDate": "2026-12-14",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "rickbaldwin947.wixsite.com",
     "pathPrefix": "/my-site",
     "datasetDate": "2023-09-14",
@@ -148179,12 +147519,6 @@
     "domain": "romain.acces461632.pro",
     "pathPrefix": "",
     "datasetDate": "2026-11-06",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "rondo.su",
-    "pathPrefix": "",
-    "datasetDate": "2023-02-05",
     "sourceID": "src_phishtank"
   },
   {
@@ -150312,12 +149646,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "schemas-portaledge.microsofts.us.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "schmidts-fresh-site.webflow.io",
     "pathPrefix": "",
     "datasetDate": "2026-05-29",
@@ -150363,6 +149691,12 @@
     "domain": "script.google.com",
     "pathPrefix": "/macros/s",
     "datasetDate": "2025-07-28",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "scsge.cfd",
+    "pathPrefix": "/review/WlCHMwLX",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -150486,12 +149820,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "secufr03.com",
-    "pathPrefix": "/5tynbei",
-    "datasetDate": "2026-12-01",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "secur531tye.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-09-29",
@@ -150519,12 +149847,6 @@
     "domain": "secure-fav-page-priv.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-05-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "secure-io-htx-wallet-x.webflow.io",
-    "pathPrefix": "",
-    "datasetDate": "2025-12-18",
     "sourceID": "src_phishtank"
   },
   {
@@ -150723,12 +150045,6 @@
     "domain": "security-server-stat-izjw.bolt.host",
     "pathPrefix": "",
     "datasetDate": "2026-10-06",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "security-server-stat-l4xl.bolt.host",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-16",
     "sourceID": "src_phishtank"
   },
   {
@@ -151305,12 +150621,6 @@
     "domain": "sg-confirmation.bolt.host",
     "pathPrefix": "/index.html",
     "datasetDate": "2026-05-21",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "sg.test122275.test-account.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-11-19",
     "sourceID": "src_phishtank"
   },
   {
@@ -153882,6 +153192,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "sign-in-to-junocom-mailbox-100485.weeblysite.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "sign-in-to-xfinity-107462.weeblysite.com",
     "pathPrefix": "",
     "datasetDate": "2026-11-05",
@@ -153966,9 +153282,9 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "simanaamina1747604953694.1930121.meusitehostgator.com.br",
-    "pathPrefix": "/argh",
-    "datasetDate": "2025-06-04",
+    "domain": "silobydesign.cfd",
+    "pathPrefix": "/review/hU92WwDQ",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -162144,12 +161460,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "speakers.arachim.org",
-    "pathPrefix": "/assets/images",
-    "datasetDate": "2026-11-10",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "speare.com",
     "pathPrefix": "/s/vYgvgfl2EytIf1EZ",
     "datasetDate": "2025-01-26",
@@ -162315,12 +161625,6 @@
     "domain": "sqe2ea.webwave.dev",
     "pathPrefix": "",
     "datasetDate": "2023-07-10",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "squid-app-67sb8.ondigitalocean.app",
-    "pathPrefix": "",
-    "datasetDate": "2026-05-01",
     "sourceID": "src_phishtank"
   },
   {
@@ -163171,12 +162475,6 @@
   },
   {
     "domain": "storage.googleapis.com",
-    "pathPrefix": "/cloudstorage-juwd/index",
-    "datasetDate": "2026-09-15",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "storage.googleapis.com",
     "pathPrefix": "/cloudstorageflowpro26/lis",
     "datasetDate": "2026-09-13",
     "sourceID": "src_phishtank"
@@ -163329,12 +162627,6 @@
     "domain": "streamable.com",
     "pathPrefix": "/x50ctu",
     "datasetDate": "2024-01-29",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "streaming-accountlogin.com",
-    "pathPrefix": "/index.php",
-    "datasetDate": "2026-03-24",
     "sourceID": "src_phishtank"
   },
   {
@@ -166530,6 +165822,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "tejidossenlana.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "telcomeebroadband.plutio.com",
     "pathPrefix": "/p/form",
     "datasetDate": "2025-07-11",
@@ -166830,6 +166128,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "thesensationgroup.com",
+    "pathPrefix": "/review/0AAQ9GQm",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "thetech-avenues.com",
     "pathPrefix": "/cbp_2_es_lp_ahc",
     "datasetDate": "2026-12-16",
@@ -166947,12 +166251,6 @@
     "domain": "time-limited-secure-content.webflow.io",
     "pathPrefix": "",
     "datasetDate": "2024-07-05",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "tino0908-ecount-dp78obhyuaqp.edgeone.dev",
-    "pathPrefix": "",
-    "datasetDate": "2026-09-16",
     "sourceID": "src_phishtank"
   },
   {
@@ -169602,12 +168900,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "transpordeurfacturationa25.info",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "transquer.square.site",
     "pathPrefix": "",
     "datasetDate": "2023-05-02",
@@ -170652,12 +169944,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "unicamenteporestetiemposinlimites.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-07",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "unicampbr2.ukit.me",
     "pathPrefix": "",
     "datasetDate": "2026-03-01",
@@ -170796,6 +170082,36 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "updatemrbe.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "updatemrbe.com",
+    "pathPrefix": "/captcha",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "updatemrbe.com",
+    "pathPrefix": "/index",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "updatemy-subscription.com",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "updatemy-subscription.com",
+    "pathPrefix": "/captcha",
+    "datasetDate": "2026-12-19",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "updatenetfx.com",
     "pathPrefix": "/captcha",
     "datasetDate": "2026-07-29",
@@ -170859,12 +170175,6 @@
     "domain": "upohold-logiinus.godaddysites.com",
     "pathPrefix": "",
     "datasetDate": "2025-08-02",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "uposp.com",
-    "pathPrefix": "/link-jp-FCJkZxdR",
-    "datasetDate": "2026-11-18",
     "sourceID": "src_phishtank"
   },
   {
@@ -171960,12 +171270,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "ventacase.it",
-    "pathPrefix": "/IsSWspv0-panelcloud/674716d0cb9ebd01bb9744dc4fd6970d",
-    "datasetDate": "2026-11-21",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "ver1fi3cat1on459.start.page",
     "pathPrefix": "",
     "datasetDate": "2023-10-22",
@@ -172518,12 +171822,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "vimaoy.sbs",
-    "pathPrefix": "/home.html",
-    "datasetDate": "2026-04-21",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "vin9144.wixsite.com",
     "pathPrefix": "/vin1",
     "datasetDate": "2026-02-06",
@@ -172587,12 +171885,6 @@
     "domain": "vinted.pl564356.shop",
     "pathPrefix": "/drukarka-3d-bambu-lab-p2s/vnz4cnzyyb70",
     "datasetDate": "2026-12-04",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "vinted.postdot.top",
-    "pathPrefix": "/samsung-galaxy-s24-ultra-256gb/lk20m6whypl3",
-    "datasetDate": "2026-12-11",
     "sourceID": "src_phishtank"
   },
   {
@@ -172719,12 +172011,6 @@
     "domain": "visualez.com",
     "pathPrefix": "/PDF/testambiences",
     "datasetDate": "2025-05-19",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "vitalcnampam.serveirc.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-12-18",
     "sourceID": "src_phishtank"
   },
   {
@@ -172905,12 +172191,6 @@
     "domain": "voicecenterjunosec.wixsite.com",
     "pathPrefix": "/juno",
     "datasetDate": "2026-06-20",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "voicemailmessageservice-103801.weeblysite.com",
-    "pathPrefix": "",
-    "datasetDate": "2026-08-08",
     "sourceID": "src_phishtank"
   },
   {
@@ -173160,12 +172440,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "w9v3b6.lat",
-    "pathPrefix": "/o/ob8hd",
-    "datasetDate": "2026-12-10",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "wa.me",
     "pathPrefix": "/+17087404909",
     "datasetDate": "2023-12-22",
@@ -173406,15 +172680,15 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "web-bpopular.webcindario.com",
-    "pathPrefix": "",
-    "datasetDate": "2024-10-08",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "web-exodea-io.pineapple.page",
     "pathPrefix": "",
     "datasetDate": "2026-01-03",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "web-ledger-live-desktop-cdn.typedream.app",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
@@ -173457,12 +172731,6 @@
     "domain": "web.solicitud-plataformamultired.click",
     "pathPrefix": "",
     "datasetDate": "2026-12-08",
-    "sourceID": "src_phishtank"
-  },
-  {
-    "domain": "web.tegqrr.top",
-    "pathPrefix": "",
-    "datasetDate": "2026-06-14",
     "sourceID": "src_phishtank"
   },
   {
@@ -174558,12 +173826,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "xiaai.net",
-    "pathPrefix": "/vpass",
-    "datasetDate": "2026-11-15",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "xiangshunjy.com",
     "pathPrefix": "/vendor/extension",
     "datasetDate": "2024-07-24",
@@ -174942,6 +174204,12 @@
     "sourceID": "src_phishtank"
   },
   {
+    "domain": "yaobmen.sbs",
+    "pathPrefix": "",
+    "datasetDate": "2026-12-20",
+    "sourceID": "src_phishtank"
+  },
+  {
     "domain": "yaquiesta.estuyo.club",
     "pathPrefix": "",
     "datasetDate": "2026-08-04",
@@ -175284,12 +174552,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "yuuchiyotong-zhang-apuri.en.download.it",
-    "pathPrefix": "/android",
-    "datasetDate": "2026-10-20",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "yxj6lj9pxd14do2r.click.mailersend.net",
     "pathPrefix": "/tl/cws",
     "datasetDate": "2026-07-02",
@@ -175494,12 +174756,6 @@
     "sourceID": "src_phishtank"
   },
   {
-    "domain": "zhenxingregong.cfd",
-    "pathPrefix": "/review/oQWrVEWi",
-    "datasetDate": "2026-12-18",
-    "sourceID": "src_phishtank"
-  },
-  {
     "domain": "zhenxiwenhua.com",
     "pathPrefix": "/mypage/ekzg",
     "datasetDate": "2026-12-03",
@@ -175521,6 +174777,12 @@
     "domain": "zhongrunshuntai.com",
     "pathPrefix": "/dkow",
     "datasetDate": "2026-09-08",
+    "sourceID": "src_phishtank"
+  },
+  {
+    "domain": "zhuixingjiaoyu.cfd",
+    "pathPrefix": "/review/eKPoVKlu",
+    "datasetDate": "2026-12-20",
     "sourceID": "src_phishtank"
   },
   {
