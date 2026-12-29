@@ -1,5 +1,39 @@
 [
   {
+    "version": "2026.12.29.gov2.2fd13b67720c",
+    "publishedAt": "2026-12-29T01:58:57Z",
+    "recordCount": 112310,
+    "sourceCount": 15,
+    "addedRecords": 486,
+    "removedRecords": 241,
+    "sourceStats": {
+      "npa-stopped-resolution": {
+        "seen": 52907,
+        "kept": 52675,
+        "droppedDedupe": 232
+      },
+      "moda-ecommerce-rpz": {
+        "seen": 1734,
+        "kept": 1651,
+        "droppedDedupe": 83
+      },
+      "npa-fake-investment": {
+        "seen": 45215,
+        "kept": 29765,
+        "droppedDedupe": 15450
+      },
+      "src_phishtank": {
+        "seen": 28219,
+        "kept": 28219,
+        "droppedDedupe": 0
+      }
+    },
+    "dedupeStats": {
+      "totalSeen": 128075,
+      "deduped": 15765
+    }
+  },
+  {
     "version": "2026.12.28.gov2.97c16b8ac4fe",
     "publishedAt": "2026-12-27T22:27:28Z",
     "recordCount": 112065,
